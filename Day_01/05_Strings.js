@@ -9,23 +9,23 @@ console.log(gameName[0]);  //to access key value
 
 console.log(gameName.__proto__);  //to access prototype
 
-console.log(gameName.toLowerCase());
+console.log(gameName.toLowerCase());  //to access method
 
-console.log(gameName.length);
+console.log(gameName.length);  //to access length property
 
-console.log(gameName.toUpperCase());
+console.log(gameName.toUpperCase());  
 
-console.log(gameName.charAt(5));
+console.log(gameName.charAt(5));  
 
-console.log(gameName.indexOf('a'));
+console.log(gameName.indexOf('a'));  
 
-console.log(gameName.substring(0, 6));
+console.log(gameName.substring(0, 6));  
 
-console.log(gameName.slice(-10, 5));
+console.log(gameName.slice(-10, 5)); 
 
 const stringTwo = "Avantika-yadav-MANIT"
 console.log(stringTwo.split('-',2));
-console.log(stringTwo.split('-'));
+console.log(stringTwo.split('-'));  
 
 const url = "https://avantika.com/avantika%20yadav"
 console.log(url.replace('%20', '~'));
