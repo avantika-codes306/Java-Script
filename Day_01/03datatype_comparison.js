@@ -23,4 +23,4 @@ console.log(undefined == 0) //false
 
 // === strict check (It also checks datatype)
 
-console.log("2" === 2);s
+console.log("2" === 2);
